@@ -5,4 +5,4 @@ Welcome to the TW5 wiki!
 ----
 
 * "refresh on these references ...
-** https://groups.google.com/d/msg/tiddlywikidev/oSq9oNVMNkE/-UNJu467AQAJ
+* ... https://groups.google.com/d/msg/tiddlywikidev/oSq9oNVMNkE/-UNJu467AQAJ
